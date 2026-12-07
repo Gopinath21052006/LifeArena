@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,6 +10,7 @@
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
+
 <body>
     <header>
         <div class="container">
@@ -55,13 +57,18 @@
                 </div>
                 <div class="author-info">
                     <h2>Gopinath </h2>
-                    <p>Hi, I’m Gopinath, and writing is my way of capturing feelings and moments that words usually leave unspoken.<br>
-                    Every book I create comes from a mix of imagination, emotion, and life experiences that shaped who I am.</p>
-                    <p> built this website to keep all my stories in one place — a space where readers can discover my work and follow my journey as an author. Each book here represents a part of me, and I hope you enjoy reading them as much as I enjoyed creating them.</p>
-                    
+                    <p>Hi, I’m Gopinath, and writing is my way of capturing feelings and moments that words usually
+                        leave unspoken.<br>
+                        Every book I create comes from a mix of imagination, emotion, and life experiences that shaped
+                        who I am.</p>
+                    <p> built this website to keep all my stories in one place — a space where readers can discover my
+                        work and follow my journey as an author. Each book here represents a part of me, and I hope you
+                        enjoy reading them as much as I enjoyed creating them.</p>
+
                     <div class="contact-info">
                         <a href="mailto:gopin6038@gmail.com"><i class="fas fa-envelope"></i> gopin6038@gmail.com </a>
-                        <a href="https://gopinath21052006.github.io/Portfolio/"><i class="fas fa-globe"></i> Gopinath/portfolio</a>
+                        <a href="https://gopinath21052006.github.io/Portfolio/"><i class="fas fa-globe"></i>
+                            Gopinath/portfolio</a>
                     </div>
                 </div>
             </div>
@@ -75,7 +82,8 @@
                 <p>Your personal digital bookshelf online</p>
                 <div class="social-links">
                     <a href="https://github.com/Gopinath21052006"><i class="fab fa-github"></i></a>
-                    <a href="https://www.instagram.com/lb_gopinath?igsh=M2xibWVqY3AwZ2d6"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.instagram.com/lb_gopinath?igsh=M2xibWVqY3AwZ2d6"><i
+                            class="fab fa-instagram"></i></a>
                     <a href="https://www.linkedin.com/in/gopinath21052006/"><i class="fab fa-linkedin"></i></a>
                 </div>
                 <p class="copyright">&copy; 2025 LifeArena. All rights reserved.</p>
@@ -109,35 +117,35 @@
         </div>
     </div>
     <div id="radioBtn">🎵</div>
-    
 
-<div id="radioPanel">
-  <div id="radioMessages"></div>
-  <input id="radioInput" placeholder="Type: play, pause, next, volume 50" />
-</div>
 
-<div id="musicPopup" class="music-popup hidden">
-  <button class="close-music" title="Close">✖</button>
+    <div id="radioPanel">
+        <div id="radioMessages"></div>
+        <input id="radioInput" placeholder="Type: play, pause, next, volume 50" />
+    </div>
 
-  <button onclick="RadioBot.playRandom()">▶️</button>
-  <button onclick="RadioBot.pause()">⏸️</button>
-  <button onclick="RadioBot.next()">⏭️</button>
-  <input type="range" min="0" max="100" value="40"
-    onchange="RadioBot.setVolume(this.value)">
-</div>
+    <div id="musicPopup" class="music-popup hidden">
+        <button class="close-music" title="Close">✖</button>
+
+        <button onclick="RadioBot.playRandom()">▶️</button>
+        <button onclick="RadioBot.pause()">⏸️</button>
+        <button onclick="RadioBot.next()">⏭️</button>
+        <input type="range" min="0" max="100" value="40" onchange="RadioBot.setVolume(this.value)">
+    </div>
 
 
 
 
     <!-- Include PDF.js library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
-    
+
     <!-- Include EPUB.js library -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/epub.js/0.3.88/epub.min.js"></script>
-    
+
     <audio id="bgPlayer"></audio>
     <script src="script.js"></script>
     <script type="module" src="./js/radio.js"></script>
 
 </body>
+
 </html>
